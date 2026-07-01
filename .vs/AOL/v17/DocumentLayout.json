@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\AOL GameProg\\AOL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C25A2919-F34B-6708-C837-CE87F9458B1C}|Assembly-CSharp.csproj|e:\\aol gameprog\\aol\\assets\\script\\ui\\scoremanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C25A2919-F34B-6708-C837-CE87F9458B1C}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\ui\\scoremanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C25A2919-F34B-6708-C837-CE87F9458B1C}|Assembly-CSharp.csproj|e:\\aol gameprog\\aol\\assets\\script\\ui\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C25A2919-F34B-6708-C837-CE87F9458B1C}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\ui\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C25A2919-F34B-6708-C837-CE87F9458B1C}|Assembly-CSharp.csproj|e:\\aol gameprog\\aol\\assets\\script\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C25A2919-F34B-6708-C837-CE87F9458B1C}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ScoreManager.cs",
+              "DocumentMoniker": "E:\\AOL GameProg\\AOL\\Assets\\Script\\UI\\ScoreManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\UI\\ScoreManager.cs",
+              "ToolTip": "E:\\AOL GameProg\\AOL\\Assets\\Script\\UI\\ScoreManager.cs",
+              "RelativeToolTip": "Assets\\Script\\UI\\ScoreManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T18:16:10.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UImanager.cs",
+              "DocumentMoniker": "E:\\AOL GameProg\\AOL\\Assets\\Script\\UI\\UImanager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\UI\\UImanager.cs",
+              "ToolTip": "E:\\AOL GameProg\\AOL\\Assets\\Script\\UI\\UImanager.cs",
+              "RelativeToolTip": "Assets\\Script\\UI\\UImanager.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T18:16:01.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "E:\\AOL GameProg\\AOL\\Assets\\Script\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\GameManager.cs",
+              "ToolTip": "E:\\AOL GameProg\\AOL\\Assets\\Script\\GameManager.cs",
+              "RelativeToolTip": "Assets\\Script\\GameManager.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T18:15:36.034Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
